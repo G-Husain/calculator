@@ -1,0 +1,58 @@
+body {
+  height: 100vh; 
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  background-color: #f0f0f0; 
+  margin: 0; 
+}
+.container{
+    background-color:rgb(159, 172, 205);
+    border: 2px solid black;
+    box-shadow: 6px 6px 6px black;
+    height: 500px;
+    width: 310px;
+    display: grid; 
+    grid-template-columns:repeat(4,1fr);
+    row-gap: 6px;
+    column-gap: 6px;
+    border-radius: 10px;
+
+    
+}
+.inp{
+    grid-column: 1/5;
+    border: 2px solid black;
+    width:280px;
+    height: 70px;
+    margin-top: 8px;
+    border-radius: 10px;
+    margin-left: 10px;
+
+}
+.btn_con{
+    height: 400px;
+    width: 300px;
+      display:grid; 
+      grid-template-columns: repeat(4,1fr);
+      row-gap: 6px;
+      column-gap: 6px;
+      margin-right: 10px;
+      margin-left: 5px;
+    }
+    .zero{
+        grid-column: 2/4;
+    }
+    .btn{
+        border-radius: 40%;
+        background-color: white
+        font-weight: bold;
+        
+    }
+
+ .yellow{
+    background-color: yellow;
+ }
+ .black{
+    background-color: rgb(82, 99, 144);
+ }
